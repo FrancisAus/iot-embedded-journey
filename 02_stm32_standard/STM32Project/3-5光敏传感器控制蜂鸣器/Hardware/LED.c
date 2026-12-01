@@ -2,8 +2,10 @@
 
 void LED_Init(void)
 {
+	//初始化时钟
 	RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOA,ENABLE);
 	
+	//定义+赋值结构体
 	GPIO_InitTypeDef GPIO_InitSructure;
 	GPIO_InitSructure.GPIO_Mode = GPIO_Mode_Out_PP;
 	GPIO_InitSructure.GPIO_Pin = GPIO_Pin_1 | GPIO_Pin_2;
