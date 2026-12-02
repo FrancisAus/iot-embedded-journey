@@ -30,7 +30,7 @@
                   {
                       "label":  "编译并运行",
                       "type":  "shell",
-                      "command":  ".\\_run.exe",
+                      "command":  "chcp 65001 > $null; .\\_run.exe",
                       "options":  {
                                       "cwd":  "${fileDirname}",
                                       "env":  {
